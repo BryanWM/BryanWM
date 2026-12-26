@@ -1,22 +1,22 @@
 {
   "username": "BryanWM",
-  "generated_at": "2026-12-25T13:43:59Z",
+  "generated_at": "2026-12-26T12:59:43Z",
   "range": {
     "start": "2025-12-21",
+    "end": "2026-12-26"
+  },
+  "total_contributions": 924,
+  "active_days": 79,
+  "avg_per_active_day": 11.7,
+  "current_streak": {
+    "length": 68,
+    "start": "2026-10-19",
     "end": "2026-12-25"
   },
-  "total_contributions": 923,
-  "active_days": 78,
-  "avg_per_active_day": 11.8,
-  "current_streak": {
-    "length": 67,
-    "start": "2026-10-19",
-    "end": "2026-12-24"
-  },
   "longest_streak": {
-    "length": 67,
+    "length": 68,
     "start": "2026-10-19",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "best_day": {
     "date": "2026-10-27",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 259
+      "total": 260
     }
   ],
   "days": [
@@ -1924,6 +1924,11 @@
     },
     {
       "date": "2026-12-25",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0,
       "level": 0
     }
